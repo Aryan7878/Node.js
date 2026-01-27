@@ -43,6 +43,7 @@
 
 // fs.closeSync(fd);
 
+//lab1
 //read file using a flag
 const fs= require("fs");
 // fs.readFile("write.txt",{flag:"r",encoding:"utf8"},(err,data)=>{
@@ -50,12 +51,13 @@ const fs= require("fs");
 //     console.log(data);
 // });
 
+//lab 2
 //Write file using a flag
-
 // fs.writeFile("write.txt","Hello World",{flag:"w"},()=>{
 //     console.log("File Written");
 // });
 
+//lab 3
 //Append data using a flag
 fs.writeFile("log.txt","Log Entry\n",{flag:"a"},()=>{
 console.log("Data appended successfully")
