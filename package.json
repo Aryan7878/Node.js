@@ -1,0 +1,20 @@
+{
+  "name": "e-learning",
+  "version": "1.0.0",
+  "description": "project (E-learning)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "projectz": "nodemon index.js",
+    "projectZ": "nodemon index.js"
+  },
+  "author": "Aryan",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
